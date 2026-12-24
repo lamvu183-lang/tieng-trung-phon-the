@@ -1,4 +1,4 @@
-# Học Tiếng Trung Phồn Thể TOCFL cùng Linn Vu
+# Học Tiếng Trung Phồn Thể cùng Linn Vu
 
 Website học và luyện thi TOCFL cho học viên du học Đài Loan, gồm 5 phần dùng chung một thanh menu và một bộ màu:
 
