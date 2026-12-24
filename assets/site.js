@@ -75,7 +75,7 @@ var GOOGLE_CLIENT_ID = "621263231741-s8o66cnmmlfi6mhqtosv4a9s53kshmp7.apps.googl
     foot.innerHTML =
       '<div class="in"><span>Học Tiếng Trung Phồn Thể cùng Linn Vu · <a href="' + root + 'chinh-sach/">Chính sách &amp; Điều khoản</a></span>' +
       '<span>Liên hệ: <a href="tel:+886965120883">+886 965 120 883</a> · <a href="https://zaloapp.com/qr/p/fwe9543sjn08" target="_blank" rel="noopener">Zalo</a></span>' +
-      '<span>Facebook: <a href="https://www.facebook.com/lamvu18393" target="_blank" rel="noopener">Linn Vu</a></span></div>';
+      '<span>Để được tư vấn du học Đài Loan, liên hệ Facebook: <a href="https://www.facebook.com/lamvu18393" target="_blank" rel="noopener">Linn Vu</a></span></div>';
     document.body.append(foot);
   }
 
