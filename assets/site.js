@@ -48,7 +48,7 @@ var GOOGLE_CLIENT_ID = "621263231741-s8o66cnmmlfi6mhqtosv4a9s53kshmp7.apps.googl
   head.innerHTML =
     '<div class="in">' +
     '<a class="site-logo" href="' + root + '"><span class="mk" aria-hidden="true">學</span>' +
-    "<span><b>Tiếng Trung Phồn Thể TOCFL</b></span></a>" +
+    "<span><b>Học Tiếng Trung Phồn Thể TOCFL cùng Linn Vu</b></span></a>" +
     '<nav class="site-nav" aria-label="Menu chính">' + links + "</nav>" +
     (GOOGLE_CLIENT_ID ? '<div class="site-user" id="site-user"></div>' : "") +
     "</div>";
@@ -73,9 +73,8 @@ var GOOGLE_CLIENT_ID = "621263231741-s8o66cnmmlfi6mhqtosv4a9s53kshmp7.apps.googl
     var foot = document.createElement("footer");
     foot.className = "site-foot";
     foot.innerHTML =
-      '<div class="in"><span>Tiếng Trung Phồn Thể TOCFL · <a href="' + root + 'chinh-sach/">Chính sách &amp; Điều khoản</a></span>' +
-      '<span>Liên hệ: <a href="tel:+886965120883">+886 965 120 883</a> · <a href="https://zaloapp.com/qr/p/fwe9543sjn08" target="_blank" rel="noopener">Zalo</a></span>' +
-      '<span>Tư vấn du học Đài Loan: <a href="https://www.duhociec.site/" target="_blank" rel="noopener">duhociec.site</a></span></div>';
+      '<div class="in"><span>Học Tiếng Trung Phồn Thể TOCFL cùng Linn Vu · <a href="' + root + 'chinh-sach/">Chính sách &amp; Điều khoản</a></span>' +
+      '<span>Liên hệ: <a href="tel:+886965120883">+886 965 120 883</a> · <a href="https://zaloapp.com/qr/p/fwe9543sjn08" target="_blank" rel="noopener">Zalo</a></span></div>';
     document.body.append(foot);
   }
 

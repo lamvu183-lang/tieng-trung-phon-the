@@ -1,6 +1,6 @@
-# Tiếng Trung Phồn Thể TOCFL
+# Học Tiếng Trung Phồn Thể TOCFL cùng Linn Vu
 
-Website học và luyện thi TOCFL cho học viên du học Đài Loan, gồm 5 phần dùng chung một thanh menu và một bộ màu (theo màu web IEC duhociec.site):
+Website học và luyện thi TOCFL cho học viên du học Đài Loan, gồm 5 phần dùng chung một thanh menu và một bộ màu:
 
 | Địa chỉ | Phần |
 |---|---|
