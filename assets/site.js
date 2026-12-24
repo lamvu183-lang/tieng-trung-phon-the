@@ -8,7 +8,7 @@
 //
 // ĐĂNG NHẬP GOOGLE: dán Client ID (lấy ở Google Cloud Console) vào GOOGLE_CLIENT_ID.
 // Để trống thì web chạy như cũ: không có nút đăng nhập, không khóa trang nào.
-var GOOGLE_CLIENT_ID = "791697607611-n8s3otagtr7d9cosse03rsc9r2fj3bvn.apps.googleusercontent.com";
+var GOOGLE_CLIENT_ID = "621263231741-s8o66cnmmlfi6mhqtosv4a9s53kshmp7.apps.googleusercontent.com";
 
 (function () {
   var me = document.currentScript;
